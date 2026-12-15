@@ -61,7 +61,7 @@ A console-based Library Management System developed using C++. The system provid
 # 🛠️ Technologies Used
 # Programming Language: C++
 # Data Storage: Text files (.txt)
-# Libraries: iostream, vector, fstream, string, iomanip, algorithm, sstream, ctime, conio.h and other standard C++ libraries.
+Libraries: iostream, vector, fstream, string, iomanip, algorithm, sstream, ctime, conio.h and other standard C++ libraries.
 
 # 📂 Project Structure
 text
